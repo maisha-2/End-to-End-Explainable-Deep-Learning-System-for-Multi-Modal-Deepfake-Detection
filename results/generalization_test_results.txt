@@ -1,0 +1,36 @@
+GENERALIZATION TEST SET
+Accuracy : 0.6154
+Precision: 0.6000
+Recall   : 0.6923
+F1-score : 0.6429
+Confusion Matrix:
+[[7 6]
+ [4 9]]
+
+              precision    recall  f1-score   support
+
+           0       0.64      0.54      0.58        13
+           1       0.60      0.69      0.64        13
+
+    accuracy                           0.62        26
+   macro avg       0.62      0.62      0.61        26
+weighted avg       0.62      0.62      0.61        26
+
+
+ORIGINAL TEST SET (sample)
+Accuracy : 0.9730
+Precision: 0.9628
+Recall   : 0.9840
+F1-score : 0.9733
+Confusion Matrix:
+[[481  19]
+ [  8 492]]
+
+              precision    recall  f1-score   support
+
+           0       0.98      0.96      0.97       500
+           1       0.96      0.98      0.97       500
+
+    accuracy                           0.97      1000
+   macro avg       0.97      0.97      0.97      1000
+weighted avg       0.97      0.97      0.97      1000

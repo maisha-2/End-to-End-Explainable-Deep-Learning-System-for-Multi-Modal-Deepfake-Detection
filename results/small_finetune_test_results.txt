@@ -1,0 +1,16 @@
+Accuracy : 0.5385
+Precision: 0.5385
+Recall   : 0.5385
+F1-score : 0.5385
+Confusion Matrix:
+[[7 6]
+ [6 7]]
+
+              precision    recall  f1-score   support
+
+        fake       0.54      0.54      0.54        13
+        real       0.54      0.54      0.54        13
+
+    accuracy                           0.54        26
+   macro avg       0.54      0.54      0.54        26
+weighted avg       0.54      0.54      0.54        26

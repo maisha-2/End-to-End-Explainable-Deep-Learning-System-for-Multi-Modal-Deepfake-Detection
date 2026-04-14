@@ -1,0 +1,23 @@
+# Secrets
+.env
+*.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Model weights (too large for git — download separately)
+*.pth
+*.pt
+
+# App runtime data
+feedback_data/
+temp_uploads/
+
+# Generated figures (run visualize_results.py to regenerate)
+results/figures/
+
+# OS
+.DS_Store
+Thumbs.db
